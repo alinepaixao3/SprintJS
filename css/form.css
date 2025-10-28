@@ -47,8 +47,28 @@ button {
     height: 40px;
     margin-right: 8px;
     float: right;
+    cursor: pointer;
 }
 
 .titulo {
     margin-left: 8px;
+}
+
+.txtLGPD {
+
+
+    display: block;
+    width: 300px;
+    margin: 8px;
+    font-size: 13px;
+    padding: 5px;
+    text-align: justify;
+}
+
+
+.off , .off:hover{
+     background-color: transparent;
+     border: 1px solid black;
+     color: black;
+     cursor: auto;
 }

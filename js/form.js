@@ -42,3 +42,20 @@ function Enviar() {
     }
 
 }
+
+
+function desbloquear (check){
+
+    const bntLGPD = document.getElementById("bntLGPD");
+    
+
+    if(check.checked){
+        bntLGPD.disabled= false;
+        bntLGPD.classList.remove("off");
+
+
+    } else {
+        bntLGPD.disabled = true;
+        bntLGPD.classList.toggle("off");
+    }
+}

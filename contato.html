@@ -46,9 +46,35 @@
                 <select name="contato" class="fordform" required>
                     <option selected>COMO DESEJA SER CONTATADO</option>
                     <option>TELEFONE</option>
-                    <option>E-MAIL</option>
+                    <option>EMAIL</option>
+                   
+
+                  
+    
+                    
                 </select>
-            <button type="submit">Enviar</button>
+                        
+                    </select>
+                </select>
+                <div class="txtLGPD">
+                 <p>“Os dados serão mantidos em nossa base de dados, só enquanto for desejado por você. A
+                    qualquer momento, será possível editar ou remover tais dados".<a target="_blank" href="https://www.ford.com.br/politica-de-privacidade/">Termos e condições </a></p>
+                </div>
+
+                   <div class="txtLGPD">
+
+                         <input type="checkbox" name="" id="check1" onchange="desbloquear(this)">
+                         <label for="check1" >Sim, li e concordo com os vossos termos.</label>
+                         </div>
+                   
+                    <div class="txtLGPD">
+
+                     <input type="checkbox" name="" id="check2">
+                     <label for="check2">Sim, também quero receber descontos e novidades.</label> 
+                    </div>
+
+
+            <button type="submit" disabled id="bntLGPD" class="off">Enviar</button>
             </form>
             </div>
         </div>
